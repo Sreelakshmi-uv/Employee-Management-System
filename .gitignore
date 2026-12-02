@@ -1,0 +1,7 @@
+bin/
+.settings/
+*.class
+/build/
+
+# Database connection file
+/src/main/java/com/mvc/dao/DBConnection.java
